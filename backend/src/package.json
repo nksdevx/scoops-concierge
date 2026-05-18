@@ -1,0 +1,9 @@
+{
+  "name": "scoops-concierge-lambda",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.654.0",
+    "stripe": "^17.0.0"
+  }
+}

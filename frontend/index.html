@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Scoops Concierge</title>
+  <script src="https://js.stripe.com/v3/"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>🍦 Scoops</h1>
+    <span class="tagline">your AI ice cream concierge</span>
+  </header>
+
+  <main>
+    <section id="chat-pane">
+      <div id="messages"></div>
+      <form id="composer">
+        <input id="input" type="text" autocomplete="off" placeholder="ask Scoops anything…" autofocus />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+    <aside id="checkout-pane" hidden>
+      <h2>Your order</h2>
+      <ul id="order-summary"></ul>
+      <div id="order-total"></div>
+      <div id="payment-element"></div>
+      <button id="pay-button" disabled>Pay</button>
+      <div id="payment-message"></div>
+    </aside>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
